@@ -22,8 +22,8 @@
 
 | Project | What it does | Stack | Live Demo |
 |---------|--------------|-------|-----------|
+| [**JobPortal**](https://github.com/Rizwaan11/JobPortal) | Multi-tenant recruitment platform — 7-stage hiring pipeline, async workflows with BullMQ | Next.js · TypeScript · Node · Express · MongoDB · Redis | [Live ↗](https://job-portal-client-virid-three.vercel.app/jobs) |
 | [**eduQuest**](https://github.com/Rizwaan11/eduQuest) | an interactive code learning platform | React · Node · Express · MongoDB | [Live ↗](#) |
-| [**Videotube**](https://github.com/Rizwaan11/chai-backend) | Videoplatform RestApi  |  Node · Express · MongoDB | 
 | [**Notes-Keeper**](https://github.com/Rizwaan11/Notes-Keeper) | A note-keeping app built with React | React | [Live ↗](#) |
 
 ---

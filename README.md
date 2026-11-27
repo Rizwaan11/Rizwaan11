@@ -1,10 +1,10 @@
-# 💫 About Me
+#  About Me
 
-🔭 I'm a junior full-stack developer working across the **MERN stack** (MongoDB, Express, React, Node.js)
-🌱 Currently leveling up with **Next.js** and **TypeScript**
-👯 Open to **junior / internship roles** and collaboration on real-world web apps
-💬 Ask me about **React, REST APIs, building full-stack apps, or anything MERN**
-⚡ Fun fact: I started out building small games (Pong, Ludo, a drum kit) before moving into full-stack web — and I still think games are the best way to learn a language
+ I'm a junior full-stack developer working across the **MERN stack** (MongoDB, Express, React, Node.js)
+ Currently leveling up with **Next.js** and **TypeScript**
+ Open to **junior / internship roles** and collaboration on real-world web apps
+ Ask me about **React, REST APIs, building full-stack apps, or anything MERN**
+ Fun fact: I started out building small games (Pong, Ludo, a drum kit) before moving into full-stack web — and I still think games are the best way to learn a language
 
 ---
 
